@@ -1,0 +1,10 @@
+^C:\USERS\SAICH\DESKTOP\STEAMHUB_NEW\OPENTOL\SRC\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/saich/Desktop/steamhub_new/opentol/src -BC:/Users/saich/Desktop/steamhub_new/opentol/build --check-stamp-file C:/Users/saich/Desktop/steamhub_new/opentol/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

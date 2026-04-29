@@ -1,0 +1,6 @@
+C:/Users/saich/Desktop/steamhub_new/opentol/build/CMakeFiles/lua_static.dir
+C:/Users/saich/Desktop/steamhub_new/opentol/build/CMakeFiles/detours.dir
+C:/Users/saich/Desktop/steamhub_new/opentol/build/CMakeFiles/OpenSteamTool.dir
+C:/Users/saich/Desktop/steamhub_new/opentol/build/CMakeFiles/dwmapi.dir
+C:/Users/saich/Desktop/steamhub_new/opentol/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/saich/Desktop/steamhub_new/opentol/build/CMakeFiles/ZERO_CHECK.dir

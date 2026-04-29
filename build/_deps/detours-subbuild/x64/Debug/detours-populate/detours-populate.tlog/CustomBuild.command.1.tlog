@@ -1,0 +1,150 @@
+^C:\USERS\SAICH\DESKTOP\STEAMHUB_NEW\OPENTOL\BUILD\_DEPS\DETOURS-SUBBUILD\CMAKEFILES\7357DB14C612A503317F9B280959D293\DETOURS-POPULATE-MKDIR.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -Dcfgdir=/Debug -P C:/Users/saich/Desktop/steamhub_new/opentol/build/_deps/detours-subbuild/detours-populate-prefix/tmp/detours-populate-mkdirs.cmake
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/saich/Desktop/steamhub_new/opentol/build/_deps/detours-subbuild/detours-populate-prefix/src/detours-populate-stamp/Debug/detours-populate-mkdir
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\SAICH\DESKTOP\STEAMHUB_NEW\OPENTOL\BUILD\_DEPS\DETOURS-SUBBUILD\CMAKEFILES\7357DB14C612A503317F9B280959D293\DETOURS-POPULATE-DOWNLOAD.RULE
+setlocal
+cd C:\Users\saich\Desktop\steamhub_new\opentol\build\_deps
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P C:/Users/saich/Desktop/steamhub_new/opentol/build/_deps/detours-subbuild/detours-populate-prefix/tmp/detours-populate-gitclone.cmake
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/saich/Desktop/steamhub_new/opentol/build/_deps/detours-subbuild/detours-populate-prefix/src/detours-populate-stamp/Debug/detours-populate-download
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\SAICH\DESKTOP\STEAMHUB_NEW\OPENTOL\BUILD\_DEPS\DETOURS-SUBBUILD\CMAKEFILES\7357DB14C612A503317F9B280959D293\DETOURS-POPULATE-UPDATE.RULE
+setlocal
+cd C:\Users\saich\Desktop\steamhub_new\opentol\build\_deps\detours-src
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -Dcan_fetch=YES -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P C:/Users/saich/Desktop/steamhub_new/opentol/build/_deps/detours-subbuild/detours-populate-prefix/tmp/detours-populate-gitupdate.cmake
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\SAICH\DESKTOP\STEAMHUB_NEW\OPENTOL\BUILD\_DEPS\DETOURS-SUBBUILD\CMAKEFILES\7357DB14C612A503317F9B280959D293\DETOURS-POPULATE-PATCH.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/saich/Desktop/steamhub_new/opentol/build/_deps/detours-subbuild/detours-populate-prefix/src/detours-populate-stamp/Debug/detours-populate-patch
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\SAICH\DESKTOP\STEAMHUB_NEW\OPENTOL\BUILD\_DEPS\DETOURS-SUBBUILD\CMAKEFILES\7357DB14C612A503317F9B280959D293\DETOURS-POPULATE-CONFIGURE.RULE
+setlocal
+cd C:\Users\saich\Desktop\steamhub_new\opentol\build\_deps\detours-build
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/saich/Desktop/steamhub_new/opentol/build/_deps/detours-subbuild/detours-populate-prefix/src/detours-populate-stamp/Debug/detours-populate-configure
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\SAICH\DESKTOP\STEAMHUB_NEW\OPENTOL\BUILD\_DEPS\DETOURS-SUBBUILD\CMAKEFILES\7357DB14C612A503317F9B280959D293\DETOURS-POPULATE-BUILD.RULE
+setlocal
+cd C:\Users\saich\Desktop\steamhub_new\opentol\build\_deps\detours-build
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/saich/Desktop/steamhub_new/opentol/build/_deps/detours-subbuild/detours-populate-prefix/src/detours-populate-stamp/Debug/detours-populate-build
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\SAICH\DESKTOP\STEAMHUB_NEW\OPENTOL\BUILD\_DEPS\DETOURS-SUBBUILD\CMAKEFILES\7357DB14C612A503317F9B280959D293\DETOURS-POPULATE-INSTALL.RULE
+setlocal
+cd C:\Users\saich\Desktop\steamhub_new\opentol\build\_deps\detours-build
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/saich/Desktop/steamhub_new/opentol/build/_deps/detours-subbuild/detours-populate-prefix/src/detours-populate-stamp/Debug/detours-populate-install
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\SAICH\DESKTOP\STEAMHUB_NEW\OPENTOL\BUILD\_DEPS\DETOURS-SUBBUILD\CMAKEFILES\7357DB14C612A503317F9B280959D293\DETOURS-POPULATE-TEST.RULE
+setlocal
+cd C:\Users\saich\Desktop\steamhub_new\opentol\build\_deps\detours-build
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/saich/Desktop/steamhub_new/opentol/build/_deps/detours-subbuild/detours-populate-prefix/src/detours-populate-stamp/Debug/detours-populate-test
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\SAICH\DESKTOP\STEAMHUB_NEW\OPENTOL\BUILD\_DEPS\DETOURS-SUBBUILD\CMAKEFILES\C28377C060F50E3A957583AF8965389E\DETOURS-POPULATE-COMPLETE.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory C:/Users/saich/Desktop/steamhub_new/opentol/build/_deps/detours-subbuild/CMakeFiles/Debug
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/saich/Desktop/steamhub_new/opentol/build/_deps/detours-subbuild/CMakeFiles/Debug/detours-populate-complete
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/saich/Desktop/steamhub_new/opentol/build/_deps/detours-subbuild/detours-populate-prefix/src/detours-populate-stamp/Debug/detours-populate-done
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\SAICH\DESKTOP\STEAMHUB_NEW\OPENTOL\BUILD\_DEPS\DETOURS-SUBBUILD\CMAKEFILES\D2D06DE451080A691364254D77E4E99F\DETOURS-POPULATE.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\SAICH\DESKTOP\STEAMHUB_NEW\OPENTOL\BUILD\_DEPS\DETOURS-SUBBUILD\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/saich/Desktop/steamhub_new/opentol/build/_deps/detours-subbuild -BC:/Users/saich/Desktop/steamhub_new/opentol/build/_deps/detours-subbuild --check-stamp-file C:/Users/saich/Desktop/steamhub_new/opentol/build/_deps/detours-subbuild/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

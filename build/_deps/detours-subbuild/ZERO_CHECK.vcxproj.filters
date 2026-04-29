@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\saich\Desktop\steamhub_new\opentol\build\_deps\detours-subbuild\CMakeFiles\d2d06de451080a691364254d77e4e99f\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{8698B090-9395-3C4A-BA77-B71DA73A16E5}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/saich/Desktop/steamhub_new/opentol/build/_deps/lua-subbuild/CMakeFiles/lua-populate"
+		},
+		{
+			"file" : "C:/Users/saich/Desktop/steamhub_new/opentol/build/_deps/lua-subbuild/CMakeFiles/b697ac186ec02560f4d2a8cca44309bb/lua-populate.rule"
+		},
+		{
+			"file" : "C:/Users/saich/Desktop/steamhub_new/opentol/build/_deps/lua-subbuild/CMakeFiles/05a9c1f636b174ab955ee79992317e79/lua-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Users/saich/Desktop/steamhub_new/opentol/build/_deps/lua-subbuild/CMakeFiles/6562ca64255cab3f8229ae355110d89d/lua-populate-build.rule"
+		},
+		{
+			"file" : "C:/Users/saich/Desktop/steamhub_new/opentol/build/_deps/lua-subbuild/CMakeFiles/6562ca64255cab3f8229ae355110d89d/lua-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Users/saich/Desktop/steamhub_new/opentol/build/_deps/lua-subbuild/CMakeFiles/6562ca64255cab3f8229ae355110d89d/lua-populate-download.rule"
+		},
+		{
+			"file" : "C:/Users/saich/Desktop/steamhub_new/opentol/build/_deps/lua-subbuild/CMakeFiles/6562ca64255cab3f8229ae355110d89d/lua-populate-install.rule"
+		},
+		{
+			"file" : "C:/Users/saich/Desktop/steamhub_new/opentol/build/_deps/lua-subbuild/CMakeFiles/6562ca64255cab3f8229ae355110d89d/lua-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/saich/Desktop/steamhub_new/opentol/build/_deps/lua-subbuild/CMakeFiles/6562ca64255cab3f8229ae355110d89d/lua-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Users/saich/Desktop/steamhub_new/opentol/build/_deps/lua-subbuild/CMakeFiles/6562ca64255cab3f8229ae355110d89d/lua-populate-test.rule"
+		},
+		{
+			"file" : "C:/Users/saich/Desktop/steamhub_new/opentol/build/_deps/lua-subbuild/CMakeFiles/6562ca64255cab3f8229ae355110d89d/lua-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"lua-populate"
+		],
+		"name" : "lua-populate"
+	}
+}
